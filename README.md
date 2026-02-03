@@ -1,7 +1,7 @@
 # Student Performance Analysis using Python
 
 ## Overview
-A beginner-friendly data analysis project using Python to analyze student final grades (G3).
+A beginner-friendly data analysis project using Python to explore student performance data, with a focus on final grades (G3).
 
 ## Tools & Technologies
 Python, Pandas, Matplotlib, VS Code, CSV Dataset
